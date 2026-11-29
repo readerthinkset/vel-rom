@@ -26795,7 +26795,28 @@
       "transliteration": "Las gan-du-ri-le sa se po-to-le-as-ca.",
       "category": "Mindfulness",
       "generated_at": "2026-11-29T05:30:16.070095"
+    },
+    {
+      "english": "Merry Christmas, have a wonderful evening!",
+      "romanian": "Crăciun fericit, să ai o seară minunată!",
+      "transliteration": "Kri-siun fe-ricit, să ai o seară mi-nu-nată!",
+      "category": "Holidays",
+      "generated_at": "2026-11-29T16:45:09.386383"
+    },
+    {
+      "english": "May your home be full of laughter.",
+      "romanian": "Să fie casa ta plină de râs.",
+      "transliteration": "Să fie ca-sa ta plină de râs.",
+      "category": "Holidays",
+      "generated_at": "2026-11-29T16:45:09.386398"
+    },
+    {
+      "english": "Enjoy the holiday meal, together at last.",
+      "romanian": "Poftă bună la masa de sărbătoare, împreună!",
+      "transliteration": "Pof-tă bună la ma-sa de săr-bă-toa-re, îm-pre-ună!",
+      "category": "Holidays",
+      "generated_at": "2026-11-29T16:45:09.386399"
     }
   ],
-  "last_updated": "2026-11-29T05:30:16.070097"
+  "last_updated": "2026-11-29T16:45:09.386401"
 }
