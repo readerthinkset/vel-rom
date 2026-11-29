@@ -26816,7 +26816,28 @@
       "transliteration": "Pof-tă bună la ma-sa de săr-bă-toa-re, îm-pre-ună!",
       "category": "Holidays",
       "generated_at": "2026-11-29T16:45:09.386399"
+    },
+    {
+      "english": "Breathe, then repeat, nice and easy.",
+      "romanian": "Respiră, apoi repetă, încet și clar.",
+      "transliteration": "Re-spi-ră, a-poi re-pe-tă, în-cet și clar.",
+      "category": "Patience",
+      "generated_at": "2026-11-29T22:39:36.336628"
+    },
+    {
+      "english": "Take your time, you’re learning.",
+      "romanian": "Ia-ți timp, chiar înveți.",
+      "transliteration": "Ia-ți timp, chiar în-veți.",
+      "category": "Patience",
+      "generated_at": "2026-11-29T22:39:36.336645"
+    },
+    {
+      "english": "Wait a second, think it through.",
+      "romanian": "Stai o clipă, gândește-te.",
+      "transliteration": "Sta-i o cli-pă, gân-deș-te-te.",
+      "category": "Patience",
+      "generated_at": "2026-11-29T22:39:36.336648"
     }
   ],
-  "last_updated": "2026-11-29T16:45:09.386401"
+  "last_updated": "2026-11-29T22:39:36.336650"
 }
