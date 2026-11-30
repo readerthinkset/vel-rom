@@ -26858,7 +26858,28 @@
       "transliteration": "POT-si sa SPUI din NOU, te rog?",
       "category": "Basic Phrases",
       "generated_at": "2026-11-30T06:01:29.442686"
+    },
+    {
+      "english": "My wrist is sore from typing.",
+      "romanian": "Îmi doare încheietura, de la tastat.",
+      "transliteration": "Imi doăre incheietura, de la tastat",
+      "category": "Body Parts",
+      "generated_at": "2026-11-30T20:52:15.922311"
+    },
+    {
+      "english": "Your shoulder feels heavy today.",
+      "romanian": "Umerii tăi sunt grei, azi.",
+      "transliteration": "Umerii tai sunt grei, azi",
+      "category": "Body Parts",
+      "generated_at": "2026-11-30T20:52:15.922323"
+    },
+    {
+      "english": "My elbow hurts when I bend it.",
+      "romanian": "Cotul meu mă doare, când îl îndoi.",
+      "transliteration": "Cotul meu ma doare, cand il indöi",
+      "category": "Body Parts",
+      "generated_at": "2026-11-30T20:52:15.922325"
     }
   ],
-  "last_updated": "2026-11-30T06:01:29.442688"
+  "last_updated": "2026-11-30T20:52:15.922326"
 }
