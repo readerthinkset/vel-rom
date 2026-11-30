@@ -26837,7 +26837,28 @@
       "transliteration": "Sta-i o cli-pă, gân-deș-te-te.",
       "category": "Patience",
       "generated_at": "2026-11-29T22:39:36.336648"
+    },
+    {
+      "english": "Hi, how are you today?",
+      "romanian": "Salut, ce faci azi?",
+      "transliteration": "Sa-LOOT, tse FA-ci a-ZEE?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-11-30T06:01:29.442671"
+    },
+    {
+      "english": "I'm learning Romanian, be patient.",
+      "romanian": "Învăț română, ai răbdare, te rog.",
+      "transliteration": "IN-vaht RO-ma-nah, ai raBDA-re, te rog",
+      "category": "Basic Phrases",
+      "generated_at": "2026-11-30T06:01:29.442684"
+    },
+    {
+      "english": "Can you say that again, please?",
+      "romanian": "Poți să spui din nou, te rog?",
+      "transliteration": "POT-si sa SPUI din NOU, te rog?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-11-30T06:01:29.442686"
     }
   ],
-  "last_updated": "2026-11-29T22:39:36.336650"
+  "last_updated": "2026-11-30T06:01:29.442688"
 }
