@@ -26900,7 +26900,28 @@
       "transliteration": "A-cum aud me-lo-dia clar, fă-ră gra-bă",
       "category": "Music",
       "generated_at": "2026-12-01T06:41:54.456484"
+    },
+    {
+      "english": "I open my eyes, and breathe in.",
+      "romanian": "Îmi deschid ochii, și trag aer adânc.",
+      "transliteration": "Im deschid ochii, si trag aer adanc",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T14:09:32.220595"
+    },
+    {
+      "english": "I sit up slowly, feeling awake.",
+      "romanian": "Mă ridic încet, simt că sunt treaz.",
+      "transliteration": "Ma ridic incet, simt ca sunt treaz",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T14:09:32.220607"
+    },
+    {
+      "english": "I check the clock, then get up.",
+      "romanian": "Mă uit la ceas, apoi mă ridic.",
+      "transliteration": "Ma uit la ceas, apoi ma ridic",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T14:09:32.220609"
     }
   ],
-  "last_updated": "2026-12-01T06:41:54.456486"
+  "last_updated": "2026-12-01T14:09:32.220611"
 }
