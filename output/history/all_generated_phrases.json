@@ -26942,7 +26942,28 @@
       "transliteration": "Inveti romaneste din vorbirea de zi cu zi.",
       "category": "Purpose",
       "generated_at": "2026-12-02T05:27:04.627498"
+    },
+    {
+      "english": "A warm roll, with butter on top.",
+      "romanian": "Un colț cald, cu unt deasupra.",
+      "transliteration": "Un colt cald, cu unt deasupra.",
+      "category": "Food",
+      "generated_at": "2026-12-02T13:55:44.058134"
+    },
+    {
+      "english": "I love tomatoes, juicy and sweet.",
+      "romanian": "Îmi plac roșiile, suculente și dulci.",
+      "transliteration": "Imi plac rosiile, suculente si dulci.",
+      "category": "Food",
+      "generated_at": "2026-12-02T13:55:44.058146"
+    },
+    {
+      "english": "Fresh cucumber, crunchy in every bite.",
+      "romanian": "Castravete proaspăt, crocant în fiecare mușcătură.",
+      "transliteration": "Castravete proaspat, crocant in fiecare muscatura.",
+      "category": "Food",
+      "generated_at": "2026-12-02T13:55:44.058148"
     }
   ],
-  "last_updated": "2026-12-02T05:27:04.627500"
+  "last_updated": "2026-12-02T13:55:44.058150"
 }
