@@ -27005,7 +27005,28 @@
       "transliteration": "Ia-o ușor, cu un pas.",
       "category": "Positive Life",
       "generated_at": "2026-12-03T09:52:37.340025"
+    },
+    {
+      "english": "The sun is out, finally.",
+      "romanian": "A ieșit soarele, în sfârșit.",
+      "transliteration": "A ieșit soarele, în sfârșit",
+      "category": "Weather",
+      "generated_at": "2026-12-03T18:39:51.847611"
+    },
+    {
+      "english": "It’s breezy today, not too cold.",
+      "romanian": "E cam vânt, dar nu e rece.",
+      "transliteration": "E cam vânt, dar nu e rece",
+      "category": "Weather",
+      "generated_at": "2026-12-03T18:39:51.847630"
+    },
+    {
+      "english": "The sky cleared up this morning.",
+      "romanian": "S-a luminat cerul, dimineața.",
+      "transliteration": "S-a luminat cerul, dimineața",
+      "category": "Weather",
+      "generated_at": "2026-12-03T18:39:51.847632"
     }
   ],
-  "last_updated": "2026-12-03T09:52:37.340027"
+  "last_updated": "2026-12-03T18:39:51.847634"
 }
