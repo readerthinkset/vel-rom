@@ -27026,7 +27026,28 @@
       "transliteration": "S-a luminat cerul, dimineața",
       "category": "Weather",
       "generated_at": "2026-12-03T18:39:51.847632"
+    },
+    {
+      "english": "I forgive you, chiar acum, fără vorbe multe.",
+      "romanian": "Te iert, chiar acum, fără prea multe vorbe.",
+      "transliteration": "Te iert, chiar a-kum, fară prea mul-te vorbe",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-03T23:39:41.510096"
+    },
+    {
+      "english": "I let it go, and I move forward.",
+      "romanian": "Dau drumul, și merg mai departe.",
+      "transliteration": "Dau dru-mul, și merg mai de-par-te",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-03T23:39:41.510111"
+    },
+    {
+      "english": "Let’s bury this, și să nu mai vorbim.",
+      "romanian": "Hai să îngropăm asta, și să nu mai vorbim.",
+      "transliteration": "Hai să în-gro-păm a-sta, și să nu mai vor-bim",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-03T23:39:41.510113"
     }
   ],
-  "last_updated": "2026-12-03T18:39:51.847634"
+  "last_updated": "2026-12-03T23:39:41.510115"
 }
