@@ -27131,7 +27131,28 @@
       "transliteration": "Ascultă, relaxează-te, apoi răspunde.",
       "category": "Success",
       "generated_at": "2026-12-05T05:55:19.625121"
+    },
+    {
+      "english": "Hope is here, right now.",
+      "romanian": "Speranța e aici, chiar acum.",
+      "transliteration": "Spe-hran-ța e a-ici, chi-ar a-kum",
+      "category": "Hope",
+      "generated_at": "2026-12-05T16:51:14.242408"
+    },
+    {
+      "english": "Keep going, even when it’s hard.",
+      "romanian": "Ține-o tot așa, chiar și când e greu.",
+      "transliteration": "ți-ne-o tot-a-șa, chi-ar și când e gheu",
+      "category": "Hope",
+      "generated_at": "2026-12-05T16:51:14.242420"
+    },
+    {
+      "english": "You can do this, one day at a time.",
+      "romanian": "Poți reuși, pas cu pas, într-o zi.",
+      "transliteration": "Poți re-uși, pas cu pas, în-tr-o zi",
+      "category": "Hope",
+      "generated_at": "2026-12-05T16:51:14.242422"
     }
   ],
-  "last_updated": "2026-12-05T05:55:19.625122"
+  "last_updated": "2026-12-05T16:51:14.242424"
 }
