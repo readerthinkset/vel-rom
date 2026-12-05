@@ -27152,7 +27152,28 @@
       "transliteration": "Poți re-uși, pas cu pas, în-tr-o zi",
       "category": "Hope",
       "generated_at": "2026-12-05T16:51:14.242422"
+    },
+    {
+      "english": "Drink water when you wake up.",
+      "romanian": "Bea apă când te trezești.",
+      "transliteration": "Bea a-pa kând te tre-zești",
+      "category": "Health",
+      "generated_at": "2026-12-05T22:41:35.783257"
+    },
+    {
+      "english": "A short walk helps your mood.",
+      "romanian": "O plimbare scurtă îți prinde bine.",
+      "transliteration": "O plim-ba-re scurtă îți prin-de bi-ne",
+      "category": "Health",
+      "generated_at": "2026-12-05T22:41:35.783270"
+    },
+    {
+      "english": "Put a little fruit in your day.",
+      "romanian": "Bagă puțin fruct în ziua ta.",
+      "transliteration": "Ba-gă puțin fruct în ziua ta",
+      "category": "Health",
+      "generated_at": "2026-12-05T22:41:35.783273"
     }
   ],
-  "last_updated": "2026-12-05T16:51:14.242424"
+  "last_updated": "2026-12-05T22:41:35.783275"
 }
