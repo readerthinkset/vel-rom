@@ -27215,7 +27215,28 @@
       "transliteration": "Pot sa-l vad, a-ici?",
       "category": "Shopping",
       "generated_at": "2026-12-06T16:50:59.625559"
+    },
+    {
+      "english": "Play smart, not just fast.",
+      "romanian": "Joacă inteligent, nu doar rapid.",
+      "transliteration": "Yoaka intligent, nu doar rapid.",
+      "category": "Sports",
+      "generated_at": "2026-12-06T22:45:24.986572"
+    },
+    {
+      "english": "Defend tight, keep them guessing.",
+      "romanian": "Apără strâns, ține-i pe ghicite.",
+      "transliteration": "Apara strans, tine-i pe ghicite.",
+      "category": "Sports",
+      "generated_at": "2026-12-06T22:45:24.986587"
+    },
+    {
+      "english": "Take the shot, commit fully.",
+      "romanian": "Trage la poartă, bagă tot",
+      "transliteration": "Trage la poarta, ba-ga tot.",
+      "category": "Sports",
+      "generated_at": "2026-12-06T22:45:24.986590"
     }
   ],
-  "last_updated": "2026-12-06T16:50:59.625561"
+  "last_updated": "2026-12-06T22:45:24.986592"
 }
