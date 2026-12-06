@@ -27194,7 +27194,28 @@
       "transliteration": "Nu aș-tepta, vo-rbeș-te ro-mâ-nă chi-ar a-cum",
       "category": "Motivation",
       "generated_at": "2026-12-06T05:43:24.826575"
+    },
+    {
+      "english": "How much for this, exactly?",
+      "romanian": "Cât costă, exact, acesta?",
+      "transliteration": "Kat costa, ekzak, aceasta?",
+      "category": "Shopping",
+      "generated_at": "2026-12-06T16:50:59.625545"
+    },
+    {
+      "english": "Do you have it in green?",
+      "romanian": "Aveți în verde?",
+      "transliteration": "A-veh-ți în ver-de?",
+      "category": "Shopping",
+      "generated_at": "2026-12-06T16:50:59.625557"
+    },
+    {
+      "english": "Can I see it in person?",
+      "romanian": "Pot să-l văd, aici?",
+      "transliteration": "Pot sa-l vad, a-ici?",
+      "category": "Shopping",
+      "generated_at": "2026-12-06T16:50:59.625559"
     }
   ],
-  "last_updated": "2026-12-06T05:43:24.826577"
+  "last_updated": "2026-12-06T16:50:59.625561"
 }
