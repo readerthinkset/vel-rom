@@ -27299,7 +27299,28 @@
       "transliteration": "Kând e greu, mergi inainte.",
       "category": "Strength",
       "generated_at": "2026-12-08T04:56:43.827759"
+    },
+    {
+      "english": "Mom, can we talk for a minute?",
+      "romanian": "Mamă, putem vorbi un minut?",
+      "transliteration": "Ma-ma, pu-dem vor-bi un mi-nut?",
+      "category": "Family Terms",
+      "generated_at": "2026-12-08T09:44:50.889989"
+    },
+    {
+      "english": "Dad, I’m running late today.",
+      "romanian": "Tată, azi întârzii.",
+      "transliteration": "Ta-ta, a-zi în-tăr-zii.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-08T09:44:50.890006"
+    },
+    {
+      "english": "Sister, you look really tired.",
+      "romanian": "Soră, pari foarte obosită.",
+      "transliteration": "So-ră, pa-ri foar-te o-bo-si-tă.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-08T09:44:50.890008"
     }
   ],
-  "last_updated": "2026-12-08T04:56:43.827761"
+  "last_updated": "2026-12-08T09:44:50.890011"
 }
