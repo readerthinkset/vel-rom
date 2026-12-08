@@ -27278,7 +27278,28 @@
       "transliteration": "Fo-lo-seste ce stii, chiar a-cum",
       "category": "Growth",
       "generated_at": "2026-12-07T21:27:48.041442"
+    },
+    {
+      "english": "Brave o să-ți iasă din tine.",
+      "romanian": "Curajul o să-ți iasă din tine.",
+      "transliteration": "Kura-jul o sa ti-iese din tine.",
+      "category": "Strength",
+      "generated_at": "2026-12-08T04:56:43.827739"
+    },
+    {
+      "english": "Respiră, apoi începi din nou.",
+      "romanian": "Respiră, apoi pornește de la capăt.",
+      "transliteration": "Respira, apo-i porneshte de la capat.",
+      "category": "Strength",
+      "generated_at": "2026-12-08T04:56:43.827756"
+    },
+    {
+      "english": "Când e greu, mergi înainte.",
+      "romanian": "Când e greu, mergi înainte.",
+      "transliteration": "Kând e greu, mergi inainte.",
+      "category": "Strength",
+      "generated_at": "2026-12-08T04:56:43.827759"
     }
   ],
-  "last_updated": "2026-12-07T21:27:48.041444"
+  "last_updated": "2026-12-08T04:56:43.827761"
 }
