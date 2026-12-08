@@ -27320,7 +27320,28 @@
       "transliteration": "So-ră, pa-ri foar-te o-bo-si-tă.",
       "category": "Family Terms",
       "generated_at": "2026-12-08T09:44:50.890008"
+    },
+    {
+      "english": "A calm cat, watches the window quietly.",
+      "romanian": "O pisică calmă, stă și se uită la fereastră.",
+      "transliteration": "O pisikă calmă, stă și se uită la ferestră",
+      "category": "Animals",
+      "generated_at": "2026-12-08T20:03:36.687005"
+    },
+    {
+      "english": "A dog runs over, wagging its tail.",
+      "romanian": "Un câine vine repede, dând din coadă.",
+      "transliteration": "Un câine vine repede, dând din coadă",
+      "category": "Animals",
+      "generated_at": "2026-12-08T20:03:36.687019"
+    },
+    {
+      "english": "A frog croaks softly, near the pond.",
+      "romanian": "O broască râde încet, lângă iaz.",
+      "transliteration": "O broască râde încet, lângă iaz",
+      "category": "Animals",
+      "generated_at": "2026-12-08T20:03:36.687021"
     }
   ],
-  "last_updated": "2026-12-08T09:44:50.890011"
+  "last_updated": "2026-12-08T20:03:36.687023"
 }
