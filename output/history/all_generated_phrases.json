@@ -27383,7 +27383,28 @@
       "transliteration": "După cinci minute, sună-mă.",
       "category": "Time",
       "generated_at": "2026-12-09T09:31:51.137199"
+    },
+    {
+      "english": "Say less, listen more, and learn.",
+      "romanian": "Vorbește mai puțin, ascultă mai mult.",
+      "transliteration": "Vorbește mai puțin, ascultă mai mult.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T23:08:12.335001"
+    },
+    {
+      "english": "Let worry go, and focus now.",
+      "romanian": "Lasă grija, și stai cu prezentul.",
+      "transliteration": "Lasă grija, și stai cu prezentul.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T23:08:12.335013"
+    },
+    {
+      "english": "A fresh start, often starts small.",
+      "romanian": "O nouă șansă începe cu pași mici.",
+      "transliteration": "O nouă șansă începe cu pași mici.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T23:08:12.335015"
     }
   ],
-  "last_updated": "2026-12-09T09:31:51.137201"
+  "last_updated": "2026-12-09T23:08:12.335017"
 }
