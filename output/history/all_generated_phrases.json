@@ -27341,7 +27341,28 @@
       "transliteration": "O broască râde încet, lângă iaz",
       "category": "Animals",
       "generated_at": "2026-12-08T20:03:36.687021"
+    },
+    {
+      "english": "Stand tall, breathe, and relax.",
+      "romanian": "Stai drept, respiră, și lasă-te mai moale.",
+      "transliteration": "Stay drept, respira, si la-sa-te mai moale",
+      "category": "Balance",
+      "generated_at": "2026-12-09T01:48:14.907541"
+    },
+    {
+      "english": "Feel your weight, steady yourself.",
+      "romanian": "Simte-ți greutatea, fă-te mai stabil.",
+      "transliteration": "Simte-ti greutatea, fa-te mai stabil",
+      "category": "Balance",
+      "generated_at": "2026-12-09T01:48:14.907554"
+    },
+    {
+      "english": "Turn slightly, keep your balance.",
+      "romanian": "Întoarce-te ușor, ține echilibrul.",
+      "transliteration": "Intoarce-te usor, tine echilibrul",
+      "category": "Balance",
+      "generated_at": "2026-12-09T01:48:14.907559"
     }
   ],
-  "last_updated": "2026-12-08T20:03:36.687023"
+  "last_updated": "2026-12-09T01:48:14.907561"
 }
