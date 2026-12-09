@@ -27362,7 +27362,28 @@
       "transliteration": "Intoarce-te usor, tine echilibrul",
       "category": "Balance",
       "generated_at": "2026-12-09T01:48:14.907559"
+    },
+    {
+      "english": "Right now, respiră, ia-o ușor.",
+      "romanian": "Chiar acum, respiră, ia-o ușor.",
+      "transliteration": "Khiar acum, respiră, ia-o ușor.",
+      "category": "Time",
+      "generated_at": "2026-12-09T09:31:51.137187"
+    },
+    {
+      "english": "În a doua, ajung la tine.",
+      "romanian": "Peste o clipă, ajung la tine.",
+      "transliteration": "Peste o clipă, ajung la tine.",
+      "category": "Time",
+      "generated_at": "2026-12-09T09:31:51.137198"
+    },
+    {
+      "english": "După cinci minute, sună-mă.",
+      "romanian": "După cinci minute, sună-mă.",
+      "transliteration": "După cinci minute, sună-mă.",
+      "category": "Time",
+      "generated_at": "2026-12-09T09:31:51.137199"
     }
   ],
-  "last_updated": "2026-12-09T01:48:14.907561"
+  "last_updated": "2026-12-09T09:31:51.137201"
 }
