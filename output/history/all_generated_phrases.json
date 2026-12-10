@@ -27425,7 +27425,28 @@
       "transliteration": "Mulțumesc pentru ajutorul de azi.",
       "category": "Gratitude",
       "generated_at": "2026-12-10T06:13:29.435110"
+    },
+    {
+      "english": "I fall for you, again and again.",
+      "romanian": "Mă îndrăgostesc de tine, iar și iar.",
+      "transliteration": "Ma indragostesc de tine, iar si iar.",
+      "category": "Love",
+      "generated_at": "2026-12-10T12:53:44.925859"
+    },
+    {
+      "english": "When I see you, I smile.",
+      "romanian": "Când te văd, zâmbesc.",
+      "transliteration": "Când te vad, zambesc.",
+      "category": "Love",
+      "generated_at": "2026-12-10T12:53:44.925871"
+    },
+    {
+      "english": "You make everyday life feel special.",
+      "romanian": "Cu tine, zilele sunt altfel.",
+      "transliteration": "Cu tine, zilele sunt altfel.",
+      "category": "Love",
+      "generated_at": "2026-12-10T12:53:44.925872"
     }
   ],
-  "last_updated": "2026-12-10T06:13:29.435112"
+  "last_updated": "2026-12-10T12:53:44.925874"
 }
