@@ -27467,7 +27467,28 @@
       "transliteration": "ȚI-ne vo-ca-le-le MOi, nu as-cu-ți-te",
       "category": "Directions",
       "generated_at": "2026-12-11T01:09:50.490307"
+    },
+    {
+      "english": "I wake up and blink a few times.",
+      "romanian": "Mă trezesc și clipește de câteva ori.",
+      "transliteration": "Ma trezesc si clipeshte de cateva ori",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-11T08:01:22.808690"
+    },
+    {
+      "english": "I turn on the lights, slowly.",
+      "romanian": "Aprind lumina, încet.",
+      "transliteration": "Aprind lumina, incet",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-11T08:01:22.808703"
+    },
+    {
+      "english": "I stretch, then sit up comfortably.",
+      "romanian": "Mă întind, apoi mă așez comod.",
+      "transliteration": "Ma intind, apoi ma asez comod",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-11T08:01:22.808705"
     }
   ],
-  "last_updated": "2026-12-11T01:09:50.490309"
+  "last_updated": "2026-12-11T08:01:22.808707"
 }
