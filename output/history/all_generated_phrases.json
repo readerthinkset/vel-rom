@@ -27551,7 +27551,28 @@
       "transliteration": "A-ksep-taht-ee plata ku kahr-dul, ah-ee",
       "category": "Basic Phrases",
       "generated_at": "2026-12-12T08:10:29.161344"
+    },
+    {
+      "english": "I’ll be there in one minute.",
+      "romanian": "Ajung într-un minut.",
+      "transliteration": "Ayung într-un mi-nut.",
+      "category": "Numbers",
+      "generated_at": "2026-12-12T13:37:36.634678"
+    },
+    {
+      "english": "Grab two more, please, for us.",
+      "romanian": "Ia încă două, te rog.",
+      "transliteration": "Ia in-kă două, te rog.",
+      "category": "Numbers",
+      "generated_at": "2026-12-12T13:37:36.634693"
+    },
+    {
+      "english": "We need three minutes, nothing more.",
+      "romanian": "Ne trebuie trei minute, gata.",
+      "transliteration": "Ne tre-buie trei mi-nute, ga-ta.",
+      "category": "Numbers",
+      "generated_at": "2026-12-12T13:37:36.634694"
     }
   ],
-  "last_updated": "2026-12-12T08:10:29.161345"
+  "last_updated": "2026-12-12T13:37:36.634696"
 }
