@@ -27572,7 +27572,28 @@
       "transliteration": "Ne tre-buie trei mi-nute, ga-ta.",
       "category": "Numbers",
       "generated_at": "2026-12-12T13:37:36.634694"
+    },
+    {
+      "english": "We shop at the Sunday market, early.",
+      "romanian": "Facem cumpărături la piața de duminică, devreme.",
+      "transliteration": "Fakem cumpărături la piața de duminică, devreme.",
+      "category": "Culture",
+      "generated_at": "2026-12-12T23:44:28.026186"
+    },
+    {
+      "english": "On holidays, everyone brings something sweet.",
+      "romanian": "De sărbători, toată lumea aduce ceva dulce.",
+      "transliteration": "De sărbători, toată lumea aduce ceva dulce.",
+      "category": "Culture",
+      "generated_at": "2026-12-12T23:44:28.026205"
+    },
+    {
+      "english": "The city smells like fresh bread today.",
+      "romanian": "Orașul miroase a pâine proaspătă azi.",
+      "transliteration": "Orașul miroase a pâine proaspătă azi.",
+      "category": "Culture",
+      "generated_at": "2026-12-12T23:44:28.026207"
     }
   ],
-  "last_updated": "2026-12-12T13:37:36.634696"
+  "last_updated": "2026-12-12T23:44:28.026209"
 }
