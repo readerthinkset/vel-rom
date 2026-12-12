@@ -27530,7 +27530,28 @@
       "transliteration": "Vocea ei îmi luminează ziua",
       "category": "Joy",
       "generated_at": "2026-12-12T01:12:36.812891"
+    },
+    {
+      "english": "Good morning, how’s your day going?",
+      "romanian": "Bună dimineața, cum îți merge ziua?",
+      "transliteration": "Bun-ah dimineatza, kum ti merge zeeua",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-12T08:10:29.161327"
+    },
+    {
+      "english": "I’m looking for a pharmacy nearby.",
+      "romanian": "Caut o farmacie, pe aici prin zonă.",
+      "transliteration": "Kaht o far-mah-tsy-e, pe ah-ee prin zohn-ah",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-12T08:10:29.161342"
+    },
+    {
+      "english": "Do you take card payments here?",
+      "romanian": "Acceptați plata cu cardul, aici?",
+      "transliteration": "A-ksep-taht-ee plata ku kahr-dul, ah-ee",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-12T08:10:29.161344"
     }
   ],
-  "last_updated": "2026-12-12T01:12:36.812893"
+  "last_updated": "2026-12-12T08:10:29.161345"
 }
