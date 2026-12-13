@@ -27593,7 +27593,28 @@
       "transliteration": "Orașul miroase a pâine proaspătă azi.",
       "category": "Culture",
       "generated_at": "2026-12-12T23:44:28.026207"
+    },
+    {
+      "english": "My lips are dry today.",
+      "romanian": "Buza mea e uscată azi.",
+      "transliteration": "Buz-a mea e uscată az-i.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-13T06:22:14.765547"
+    },
+    {
+      "english": "Your forehead is sweaty from running.",
+      "romanian": "Fruntea ta e transpirată de la alergat.",
+      "transliteration": "Fruntea ta e transpira-tă de la aler-gat.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-13T06:22:14.765558"
+    },
+    {
+      "english": "His ear feels blocked up.",
+      "romanian": "Urechea lui e înfundată.",
+      "transliteration": "Urechea lui e infun-dată.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-13T06:22:14.765560"
     }
   ],
-  "last_updated": "2026-12-12T23:44:28.026209"
+  "last_updated": "2026-12-13T06:22:14.765565"
 }
