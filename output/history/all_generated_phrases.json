@@ -27614,7 +27614,28 @@
       "transliteration": "Urechea lui e infun-dată.",
       "category": "Body Parts",
       "generated_at": "2026-12-13T06:22:14.765560"
+    },
+    {
+      "english": "Hi! How’s it going today?",
+      "romanian": "Salut! Cum merge azi?",
+      "transliteration": "Sa-lut! Kum merje azi?",
+      "category": "Greetings",
+      "generated_at": "2026-12-13T11:35:14.630711"
+    },
+    {
+      "english": "Hey, great to see you!",
+      "romanian": "Hei, ce bine te văd!",
+      "transliteration": "Hei, tshe bine te vad!",
+      "category": "Greetings",
+      "generated_at": "2026-12-13T11:35:14.630728"
+    },
+    {
+      "english": "Good morning! Ready for Romanian?",
+      "romanian": "Bună dimineața! Gata pentru română?",
+      "transliteration": "Boo-nah di-mi-neeatsa! Ga-ta pen-tru ro-manah?",
+      "category": "Greetings",
+      "generated_at": "2026-12-13T11:35:14.630731"
     }
   ],
-  "last_updated": "2026-12-13T06:22:14.765565"
+  "last_updated": "2026-12-13T11:35:14.630734"
 }
