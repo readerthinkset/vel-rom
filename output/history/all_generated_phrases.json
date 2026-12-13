@@ -27635,7 +27635,28 @@
       "transliteration": "Boo-nah di-mi-neeatsa! Ga-ta pen-tru ro-manah?",
       "category": "Greetings",
       "generated_at": "2026-12-13T11:35:14.630731"
+    },
+    {
+      "english": "I’m in trouble, please help me.",
+      "romanian": "Sunt în necaz, ajutați-mă, vă rog.",
+      "transliteration": "Sunt in necaz, ajutati-ma, va rog.",
+      "category": "Emergency",
+      "generated_at": "2026-12-13T23:31:00.696629"
+    },
+    {
+      "english": "Can someone call the police, please?",
+      "romanian": "Poate cineva să sune la poliție, vă rog?",
+      "transliteration": "Poate cineva sa sune la politie, va rog?",
+      "category": "Emergency",
+      "generated_at": "2026-12-13T23:31:00.696645"
+    },
+    {
+      "english": "There’s an accident up ahead.",
+      "romanian": "E un accident mai în față.",
+      "transliteration": "E un accident mai in fata.",
+      "category": "Emergency",
+      "generated_at": "2026-12-13T23:31:00.696647"
     }
   ],
-  "last_updated": "2026-12-13T11:35:14.630734"
+  "last_updated": "2026-12-13T23:31:00.696649"
 }
