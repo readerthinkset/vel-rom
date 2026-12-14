@@ -27677,7 +27677,28 @@
       "transliteration": "Suna-i, doar un minut, sa vezi cum sunt.",
       "category": "Kindness",
       "generated_at": "2026-12-14T06:20:10.687752"
+    },
+    {
+      "english": "I feel a little uneasy, quietly.",
+      "romanian": "Simt un pic de neliniște, în tăcere.",
+      "transliteration": "Simt un pic de neliniste, in tacere.",
+      "category": "Feelings",
+      "generated_at": "2026-12-14T12:21:40.949380"
+    },
+    {
+      "english": "I’m overwhelmed, but I keep going.",
+      "romanian": "Sunt copleșit, dar tot merg înainte.",
+      "transliteration": "Sunt coplesit, dar tot merg inainte.",
+      "category": "Feelings",
+      "generated_at": "2026-12-14T12:21:40.949392"
+    },
+    {
+      "english": "I feel lighter, like something helped.",
+      "romanian": "Mă simt mai ușor, ca după un ajutor.",
+      "transliteration": "Ma simt mai usor, ca dupa un ajutor.",
+      "category": "Feelings",
+      "generated_at": "2026-12-14T12:21:40.949394"
     }
   ],
-  "last_updated": "2026-12-14T06:20:10.687754"
+  "last_updated": "2026-12-14T12:21:40.949396"
 }
