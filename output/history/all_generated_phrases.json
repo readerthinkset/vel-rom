@@ -27656,7 +27656,28 @@
       "transliteration": "E un accident mai in fata.",
       "category": "Emergency",
       "generated_at": "2026-12-13T23:31:00.696647"
+    },
+    {
+      "english": "It costs nothing to be kind.",
+      "romanian": "Nu te costă nimic să fii bun.",
+      "transliteration": "Nu te costa nimic sa fii bun.",
+      "category": "Kindness",
+      "generated_at": "2026-12-14T06:20:10.687735"
+    },
+    {
+      "english": "Give a smile, even to strangers.",
+      "romanian": "Dă un zâmbet, și la străini.",
+      "transliteration": "Da un zambet, si la straini.",
+      "category": "Kindness",
+      "generated_at": "2026-12-14T06:20:10.687750"
+    },
+    {
+      "english": "Check on them, just for a minute.",
+      "romanian": "Sună-i, doar un minut, să vezi cum sunt.",
+      "transliteration": "Suna-i, doar un minut, sa vezi cum sunt.",
+      "category": "Kindness",
+      "generated_at": "2026-12-14T06:20:10.687752"
     }
   ],
-  "last_updated": "2026-12-13T23:31:00.696649"
+  "last_updated": "2026-12-14T06:20:10.687754"
 }
