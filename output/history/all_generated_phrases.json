@@ -27845,7 +27845,28 @@
       "transliteration": "Aerul pare umed și apăsător.",
       "category": "Weather",
       "generated_at": "2026-12-16T18:40:48.880088"
+    },
+    {
+      "english": "Do it scared, but do it.",
+      "romanian": "Fă-o chiar dacă ți-e frică.",
+      "transliteration": "Fă-o chiar dacă ți-e frică.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T23:00:24.709675"
+    },
+    {
+      "english": "Keep moving, even when it hurts.",
+      "romanian": "Mergi mai departe, chiar dacă doare.",
+      "transliteration": "Mergi mai departe, chiar dacă doare.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T23:00:24.709691"
+    },
+    {
+      "english": "Speak up, when something feels wrong.",
+      "romanian": "Vorbește când ceva nu e în regulă.",
+      "transliteration": "Vorbește când ceva nu e în regulă.",
+      "category": "Courage",
+      "generated_at": "2026-12-16T23:00:24.709694"
     }
   ],
-  "last_updated": "2026-12-16T18:40:48.880090"
+  "last_updated": "2026-12-16T23:00:24.709695"
 }
