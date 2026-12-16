@@ -27782,7 +27782,28 @@
       "transliteration": "Nicio gri-ja, se mai în-tâm-plă la to-tsi.",
       "category": "Common Expressions",
       "generated_at": "2026-12-16T03:30:25.432464"
+    },
+    {
+      "english": "This jacket keeps me warm, no fuss.",
+      "romanian": "Geaca asta mă ține cald, fără bătăi de cap.",
+      "transliteration": "Gea-ca a-sta mă ți-ne cald, fă-ră bă-tăi de cap.",
+      "category": "Clothes",
+      "generated_at": "2026-12-16T07:41:01.354904"
+    },
+    {
+      "english": "These socks feel cozy all day.",
+      "romanian": "Șosetele astea sunt comode toată ziua.",
+      "transliteration": "Șo-se-te-le a-ste-a sunt co-mo-de toa-tă ziu-a.",
+      "category": "Clothes",
+      "generated_at": "2026-12-16T07:41:01.354918"
+    },
+    {
+      "english": "That dress fits me perfectly today.",
+      "romanian": "Rochia aia îmi stă perfect azi.",
+      "transliteration": "Ro-chi-a ai-a îmi stă per-fect a-zi.",
+      "category": "Clothes",
+      "generated_at": "2026-12-16T07:41:01.354920"
     }
   ],
-  "last_updated": "2026-12-16T03:30:25.432466"
+  "last_updated": "2026-12-16T07:41:01.354921"
 }
