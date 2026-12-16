@@ -27761,7 +27761,28 @@
       "transliteration": "Descarc actualizările, merge repede.",
       "category": "Technology",
       "generated_at": "2026-12-15T18:13:40.673854"
+    },
+    {
+      "english": "Hi, how are you doing today?",
+      "romanian": "Salut, ce faci, cum ești azi?",
+      "transliteration": "Sa-lut, ce fa-ci, kum ești a-zhi?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-16T03:30:25.432450"
+    },
+    {
+      "english": "I’m running a bit late, sorry!",
+      "romanian": "Întârzii puțin, îmi pare rău!",
+      "transliteration": "In-tär-zi-i pu-tin, imi pa-re rau!",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-16T03:30:25.432462"
+    },
+    {
+      "english": "No worries, it happens to everyone.",
+      "romanian": "Nicio grijă, se mai întâmplă la toți.",
+      "transliteration": "Nicio gri-ja, se mai în-tâm-plă la to-tsi.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-16T03:30:25.432464"
     }
   ],
-  "last_updated": "2026-12-15T18:13:40.673856"
+  "last_updated": "2026-12-16T03:30:25.432466"
 }
