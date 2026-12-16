@@ -27803,7 +27803,28 @@
       "transliteration": "Ro-chi-a ai-a îmi stă per-fect a-zi.",
       "category": "Clothes",
       "generated_at": "2026-12-16T07:41:01.354920"
+    },
+    {
+      "english": "I track my expenses, no surprises.",
+      "romanian": "Îmi urmăresc cheltuielile, fără surprize.",
+      "transliteration": "Imi urmarec cheltuielile, fară surprize.",
+      "category": "Finance",
+      "generated_at": "2026-12-16T10:57:58.042727"
+    },
+    {
+      "english": "I pay on time, every month.",
+      "romanian": "Plătesc la timp, în fiecare lună.",
+      "transliteration": "Plătesc la timp, in fiecare luna.",
+      "category": "Finance",
+      "generated_at": "2026-12-16T10:57:58.042742"
+    },
+    {
+      "english": "I keep an emergency fund, always.",
+      "romanian": "Țin un fond de urgență, mereu.",
+      "transliteration": "Țin un fond de urgenta, mereu.",
+      "category": "Finance",
+      "generated_at": "2026-12-16T10:57:58.042744"
     }
   ],
-  "last_updated": "2026-12-16T07:41:01.354921"
+  "last_updated": "2026-12-16T10:57:58.042746"
 }
