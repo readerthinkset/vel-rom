@@ -27908,7 +27908,28 @@
       "transliteration": "Sună un prieten, chiar contează.",
       "category": "Positive Life",
       "generated_at": "2026-12-17T14:54:22.191762"
+    },
+    {
+      "english": "Try these roasted peppers, they smell great.",
+      "romanian": "Gustează ardeii copți, miroase superb.",
+      "transliteration": "Gust-ează ardeii copți, miroase superb.",
+      "category": "Food",
+      "generated_at": "2026-12-17T20:28:51.066317"
+    },
+    {
+      "english": "A spoonful of soup, and I’m good.",
+      "romanian": "Înghiți o lingură de supă, și gata.",
+      "transliteration": "Inghiți o lingură de supă, și gata.",
+      "category": "Food",
+      "generated_at": "2026-12-17T20:28:51.066335"
+    },
+    {
+      "english": "That garlic bread is dangerously good.",
+      "romanian": "Pâinea cu usturoi e prea bună.",
+      "transliteration": "Pâinea cu usturoi e prea bună.",
+      "category": "Food",
+      "generated_at": "2026-12-17T20:28:51.066337"
     }
   ],
-  "last_updated": "2026-12-17T14:54:22.191764"
+  "last_updated": "2026-12-17T20:28:51.066340"
 }
