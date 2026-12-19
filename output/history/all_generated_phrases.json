@@ -28034,7 +28034,28 @@
       "transliteration": "E o toaleta prin zona asta?",
       "category": "Travel",
       "generated_at": "2026-12-19T13:53:03.298583"
+    },
+    {
+      "english": "I’m really glad you’re here with me.",
+      "romanian": "Sunt tare bucuros că ești aici cu mine.",
+      "transliteration": "Sunt tare bucuros ka esti aici cu mine.",
+      "category": "Relationships",
+      "generated_at": "2026-12-19T19:43:59.461924"
+    },
+    {
+      "english": "Say it again, I love hearing that.",
+      "romanian": "Spune-o încă o dată, îmi place.",
+      "transliteration": "Spune-o inca o data, imi place.",
+      "category": "Relationships",
+      "generated_at": "2026-12-19T19:43:59.461940"
+    },
+    {
+      "english": "When you smile, everything gets easier.",
+      "romanian": "Când zâmbești, totul devine mai ușor.",
+      "transliteration": "Când zâmbești, totul devine mai ushor.",
+      "category": "Relationships",
+      "generated_at": "2026-12-19T19:43:59.461941"
     }
   ],
-  "last_updated": "2026-12-19T13:53:03.298585"
+  "last_updated": "2026-12-19T19:43:59.461943"
 }
