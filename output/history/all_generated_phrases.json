@@ -28097,7 +28097,28 @@
       "transliteration": "Ce-re a-ju-tor, o-a-me-nii sunt a-ma-bi-li",
       "category": "Purpose",
       "generated_at": "2026-12-20T14:06:02.847520"
+    },
+    {
+      "english": "Say it slowly, then speed up.",
+      "romanian": "Spune încet, apoi mai repede.",
+      "transliteration": "Spoon-eh încet, apoi mai repe-deh.",
+      "category": "Growth",
+      "generated_at": "2026-12-20T19:56:30.220436"
+    },
+    {
+      "english": "Ask one question, use please.",
+      "romanian": "Pune o întrebare, spune te rog.",
+      "transliteration": "Poon-eh oh în-treh-bare, spooneh teh rog.",
+      "category": "Growth",
+      "generated_at": "2026-12-20T19:56:30.220453"
+    },
+    {
+      "english": "Make a mistake, then correct yourself.",
+      "romanian": "Greșești, apoi repari imediat.",
+      "transliteration": "Greșești, apoi reparey imedi-at.",
+      "category": "Growth",
+      "generated_at": "2026-12-20T19:56:30.220454"
     }
   ],
-  "last_updated": "2026-12-20T14:06:02.847522"
+  "last_updated": "2026-12-20T19:56:30.220456"
 }
