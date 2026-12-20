@@ -28055,7 +28055,28 @@
       "transliteration": "Când zâmbești, totul devine mai ushor.",
       "category": "Relationships",
       "generated_at": "2026-12-19T19:43:59.461941"
+    },
+    {
+      "english": "Say it again, a little faster.",
+      "romanian": "Spune-l din nou, puțin mai repede.",
+      "transliteration": "Spune-l din nou, pițin mai repede",
+      "category": "Education",
+      "generated_at": "2026-12-20T03:35:16.631928"
+    },
+    {
+      "english": "Repeat with me, then switch roles.",
+      "romanian": "Repetă cu mine, apoi schimbăm rolurile.",
+      "transliteration": "Repeta cu mine, apoi schimbam rolurile",
+      "category": "Education",
+      "generated_at": "2026-12-20T03:35:16.631947"
+    },
+    {
+      "english": "Try this sentence in a question.",
+      "romanian": "Încearcă propoziția asta, ca întrebare.",
+      "transliteration": "Injarcă propoziția asta, ca intrebare",
+      "category": "Education",
+      "generated_at": "2026-12-20T03:35:16.631949"
     }
   ],
-  "last_updated": "2026-12-19T19:43:59.461943"
+  "last_updated": "2026-12-20T03:35:16.631952"
 }
