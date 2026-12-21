@@ -28160,7 +28160,28 @@
       "transliteration": "Ku tine, clipurile de zi ku zi sunt dulci.",
       "category": "Love",
       "generated_at": "2026-12-21T17:37:09.681734"
+    },
+    {
+      "english": "Drink water before you feel thirsty.",
+      "romanian": "Bea apă înainte să-ți fie sete.",
+      "transliteration": "Bea ah-pah inainte sa-ti fie seh-teh",
+      "category": "Health",
+      "generated_at": "2026-12-21T22:56:32.092156"
+    },
+    {
+      "english": "Take a short walk after meals.",
+      "romanian": "Ia o plimbare scurtă după masă.",
+      "transliteration": "Ia oh plimbare s-cul-ta dupah ma-sah",
+      "category": "Health",
+      "generated_at": "2026-12-21T22:56:32.092171"
+    },
+    {
+      "english": "Eat slowly, then stop when full.",
+      "romanian": "Mănâncă încet, apoi te oprești când ești sătul.",
+      "transliteration": "Mananca in-cet, ap-oi te opresti kan dee-set sa-tul",
+      "category": "Health",
+      "generated_at": "2026-12-21T22:56:32.092172"
     }
   ],
-  "last_updated": "2026-12-21T17:37:09.681739"
+  "last_updated": "2026-12-21T22:56:32.092174"
 }
