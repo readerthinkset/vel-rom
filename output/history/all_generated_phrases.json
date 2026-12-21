@@ -28118,7 +28118,28 @@
       "transliteration": "Greșești, apoi reparey imedi-at.",
       "category": "Growth",
       "generated_at": "2026-12-20T19:56:30.220454"
+    },
+    {
+      "english": "Mom, can you call me back?",
+      "romanian": "Mamă, poți să mă suni înapoi?",
+      "transliteration": "Maa-may, poot shi maa sun-ee in-apoey?",
+      "category": "Family Terms",
+      "generated_at": "2026-12-21T03:53:37.932563"
+    },
+    {
+      "english": "Dad, could we have dinner together?",
+      "romanian": "Tată, putem să mâncăm împreună azi?",
+      "transliteration": "Ta-tae, puhtem sa man-кам împreună ah-zee?",
+      "category": "Family Terms",
+      "generated_at": "2026-12-21T03:53:37.932583"
+    },
+    {
+      "english": "Grandma, let's go for a walk.",
+      "romanian": "Bunico, hai să ieșim la plimbare.",
+      "transliteration": "Bu-nee-ko, hai sa ye-shim la plim-ba-re",
+      "category": "Family Terms",
+      "generated_at": "2026-12-21T03:53:37.932585"
     }
   ],
-  "last_updated": "2026-12-20T19:56:30.220456"
+  "last_updated": "2026-12-21T03:53:37.932587"
 }
