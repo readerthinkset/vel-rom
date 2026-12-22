@@ -28202,7 +28202,28 @@
       "transliteration": "Vorbește cu mine mai târziu, după.",
       "category": "Time",
       "generated_at": "2026-12-22T05:28:38.390282"
+    },
+    {
+      "english": "Pause a moment, then try again.",
+      "romanian": "Fă o pauză, apoi încearcă din nou.",
+      "transliteration": "Fa o pauza, apoi incearca din nou",
+      "category": "Success",
+      "generated_at": "2026-12-22T15:36:01.513881"
+    },
+    {
+      "english": "Say it once, then let it go.",
+      "romanian": "Spune-l o dată, apoi lasă-l așa.",
+      "transliteration": "Spune-l o data, apoi lasa-l asa",
+      "category": "Success",
+      "generated_at": "2026-12-22T15:36:01.513898"
+    },
+    {
+      "english": "Keep going, even if it's imperfect.",
+      "romanian": "Continuă, chiar dacă nu iese perfect.",
+      "transliteration": "Continua, chiar daca nu iese perfect",
+      "category": "Success",
+      "generated_at": "2026-12-22T15:36:01.513901"
     }
   ],
-  "last_updated": "2026-12-22T05:28:38.390284"
+  "last_updated": "2026-12-22T15:36:01.513903"
 }
