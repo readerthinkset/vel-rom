@@ -28181,7 +28181,28 @@
       "transliteration": "Mananca in-cet, ap-oi te opresti kan dee-set sa-tul",
       "category": "Health",
       "generated_at": "2026-12-21T22:56:32.092172"
+    },
+    {
+      "english": "Just a second, I'm on my way.",
+      "romanian": "Stai puțin, sunt pe drum.",
+      "transliteration": "StaI puțin, sunt pe drum.",
+      "category": "Time",
+      "generated_at": "2026-12-22T05:28:38.390267"
+    },
+    {
+      "english": "Take your time, no rush, really.",
+      "romanian": "Ia-ți timp, nu e grabă, chiar.",
+      "transliteration": "Ia-ți timp, nu e grabă, chiar.",
+      "category": "Time",
+      "generated_at": "2026-12-22T05:28:38.390280"
+    },
+    {
+      "english": "We’ll talk later, after things settle.",
+      "romanian": "Vorbește cu mine mai târziu, după.",
+      "transliteration": "Vorbește cu mine mai târziu, după.",
+      "category": "Time",
+      "generated_at": "2026-12-22T05:28:38.390282"
     }
   ],
-  "last_updated": "2026-12-21T22:56:32.092174"
+  "last_updated": "2026-12-22T05:28:38.390284"
 }
