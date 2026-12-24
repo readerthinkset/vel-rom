@@ -28307,7 +28307,28 @@
       "transliteration": "Sa fie masa plină cu bunatati.",
       "category": "Holidays",
       "generated_at": "2026-12-23T21:16:03.596438"
+    },
+    {
+      "english": "Repeat after me, one more time.",
+      "romanian": "Repetă după mine, încă o dată.",
+      "transliteration": "Repeta dup-a mine, inca o data",
+      "category": "Directions",
+      "generated_at": "2026-12-24T04:49:43.579550"
+    },
+    {
+      "english": "Say it slowly, then speak normally.",
+      "romanian": "Spune încet, apoi normal.",
+      "transliteration": "Spune incet, apoi normal",
+      "category": "Directions",
+      "generated_at": "2026-12-24T04:49:43.579563"
+    },
+    {
+      "english": "Break the word into syllables.",
+      "romanian": "Desparte cuvântul în silabe.",
+      "transliteration": "Desparte cuvantul in silabe",
+      "category": "Directions",
+      "generated_at": "2026-12-24T04:49:43.579565"
     }
   ],
-  "last_updated": "2026-12-23T21:16:03.596440"
+  "last_updated": "2026-12-24T04:49:43.579567"
 }
