@@ -28328,7 +28328,28 @@
       "transliteration": "Desparte cuvantul in silabe",
       "category": "Directions",
       "generated_at": "2026-12-24T04:49:43.579565"
+    },
+    {
+      "english": "I need one more pen, please.",
+      "romanian": "Îmi trebuie încă un pix, te rog.",
+      "transliteration": "Imi trebuie inca un pix, te rog",
+      "category": "Numbers",
+      "generated_at": "2026-12-24T15:28:45.594168"
+    },
+    {
+      "english": "Let’s do two more questions.",
+      "romanian": "Mai facem încă două întrebări.",
+      "transliteration": "Mai facem inca doua intrebari",
+      "category": "Numbers",
+      "generated_at": "2026-12-24T15:28:45.594185"
+    },
+    {
+      "english": "Give me three of those, please.",
+      "romanian": "Dă-mi trei din astea, te rog.",
+      "transliteration": "Da-mi trei din astea, te rog",
+      "category": "Numbers",
+      "generated_at": "2026-12-24T15:28:45.594187"
     }
   ],
-  "last_updated": "2026-12-24T04:49:43.579567"
+  "last_updated": "2026-12-24T15:28:45.594189"
 }
