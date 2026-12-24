@@ -28349,7 +28349,28 @@
       "transliteration": "Da-mi trei din astea, te rog",
       "category": "Numbers",
       "generated_at": "2026-12-24T15:28:45.594187"
+    },
+    {
+      "english": "Do you have it in blue?",
+      "romanian": "Aveți și în albastru?",
+      "transliteration": "Aveti si in albastru?",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T21:15:24.432650"
+    },
+    {
+      "english": "Is this real leather or synthetic?",
+      "romanian": "E piele naturală sau e sintetic?",
+      "transliteration": "E piele naturala sau e sintetic?",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T21:15:24.432667"
+    },
+    {
+      "english": "Can I get a receipt, please?",
+      "romanian": "Îmi dați o chitanță, vă rog?",
+      "transliteration": "Imi dati o chitanta, va rog?",
+      "category": "Shopping",
+      "generated_at": "2026-12-24T21:15:24.432669"
     }
   ],
-  "last_updated": "2026-12-24T15:28:45.594189"
+  "last_updated": "2026-12-24T21:15:24.432671"
 }
