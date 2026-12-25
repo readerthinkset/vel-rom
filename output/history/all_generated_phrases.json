@@ -28412,7 +28412,28 @@
       "transliteration": "Re-zis-tă, ești a-proa-pe.",
       "category": "Strength",
       "generated_at": "2026-12-25T15:29:50.112414"
+    },
+    {
+      "english": "Inhale, then relax your shoulders down.",
+      "romanian": "Inhalează, apoi lasă umerii în jos.",
+      "transliteration": "IN-hā-lē-azā, a-poi la-să u-me-ri-i în jós",
+      "category": "Balance",
+      "generated_at": "2026-12-25T21:15:25.125570"
+    },
+    {
+      "english": "Exhale slowly, keep your core awake.",
+      "romanian": "Expiră încet, ține-ți abdomenul activ.",
+      "transliteration": "E-xpi-ră în-cet, țī-ne-ți ab-do-me-nul ac-tiv",
+      "category": "Balance",
+      "generated_at": "2026-12-25T21:15:25.125583"
+    },
+    {
+      "english": "Let your weight settle, don’t rush.",
+      "romanian": "Lasă greutatea să se așeze, fără grabă.",
+      "transliteration": "La-să gre-u-ta-tea să se a-sé-ze, fă-ră gra-bă",
+      "category": "Balance",
+      "generated_at": "2026-12-25T21:15:25.125584"
     }
   ],
-  "last_updated": "2026-12-25T15:29:50.112416"
+  "last_updated": "2026-12-25T21:15:25.125585"
 }
