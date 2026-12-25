@@ -28370,7 +28370,28 @@
       "transliteration": "Imi dati o chitanta, va rog?",
       "category": "Shopping",
       "generated_at": "2026-12-24T21:15:24.432669"
+    },
+    {
+      "english": "Thank you, you helped me out today.",
+      "romanian": "Mulțumesc, m-ai scos azi din încurcătură.",
+      "transliteration": "Mulțumesc, m-ai scos azi din încurcătură.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-25T04:34:17.039088"
+    },
+    {
+      "english": "Thanks, your advice was spot on.",
+      "romanian": "Mulțumesc, sfatul tău a nimerit perfect.",
+      "transliteration": "Mulțumesc, sfatul tău a nimerit perfect.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-25T04:34:17.039104"
+    },
+    {
+      "english": "I appreciate it, that was really kind.",
+      "romanian": "Îți mulțumesc, a fost foarte drăguț.",
+      "transliteration": "Iți mulțumesc, a fost foarte drăguț.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-25T04:34:17.039106"
     }
   ],
-  "last_updated": "2026-12-24T21:15:24.432671"
+  "last_updated": "2026-12-25T04:34:17.039108"
 }
