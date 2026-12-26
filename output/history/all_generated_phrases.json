@@ -28433,7 +28433,28 @@
       "transliteration": "La-să gre-u-ta-tea să se a-sé-ze, fă-ră gra-bă",
       "category": "Balance",
       "generated_at": "2026-12-25T21:15:25.125584"
+    },
+    {
+      "english": "I take a deep breath and relax.",
+      "romanian": "Îmi fac loc de o respirație adâncă.",
+      "transliteration": "Im fac loc de o respiratie adanca",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-26T04:31:18.943339"
+    },
+    {
+      "english": "I sit up and check the time.",
+      "romanian": "Mă ridic și mă uit la oră.",
+      "transliteration": "Ma ridic si ma uit la ora",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-26T04:31:18.943367"
+    },
+    {
+      "english": "I open my phone, just for a second.",
+      "romanian": "Deschid telefonul, doar un minut.",
+      "transliteration": "Deschid telefonul, doar un minut",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-26T04:31:18.943372"
     }
   ],
-  "last_updated": "2026-12-25T21:15:25.125585"
+  "last_updated": "2026-12-26T04:31:18.943376"
 }
